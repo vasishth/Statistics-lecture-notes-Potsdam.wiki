@@ -17,3 +17,19 @@ Example:
                      grepl("^dead",x[4])),1,0)
 
 Note to self: see MAS6012Ex3 for context.
+
+# Obscure Sweave stuff
+
+In a multicol environment, if you want to generate Sweave figures without having them look outsized, make sure you specify: 
+
+     \usepackage{float}
+     \setkeys{Gin}{width=0.25\textwidth}
+
+And then do:
+
+    \begin{figure}[H]
+    \caption{Kaplan-Meier plot for Harrell example.}
+    <<fig=TRUE>>=
+    plot(harrell_fit)
+    @
+    \end{figure}
