@@ -34,6 +34,6 @@ And then do:
     @
     \end{figure}
 
-# Stan stuff:
+# Stan stuff
 
 In the data, if a continuous predictor is included, it has to be a vector. Use as.vector to enforce that. This is some weird R-specific problem.
