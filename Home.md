@@ -18,7 +18,7 @@ Example:
 
 Note to self: see MAS6012Ex3 for context.
 
-# Obscure Sweave stuff
+# Obscure Sweave stuff: Generating figures in multicol
 
 In a multicol environment, if you want to generate Sweave figures without having them look outsized, make sure you specify: 
 
@@ -34,6 +34,17 @@ And then do:
     @
     \end{figure}
 
+# Obscure Sweave stuff: math environment in LaTeX tables
+
+to-do
+
 # Stan stuff
 
 In the data, if a continuous predictor is included, it has to be a vector. Use as.vector to enforce that. This is some weird R-specific problem.
+
+# Writing APA style papers using markdown
+    install.packages("rmarkdown")
+    devtools::install_github("crsh/papaja")
+    rmarkdown::draft("mymanuscript.Rmd", template = "apa6_pdf", package = "papaja")
+    rmarkdown::draft("mymanuscript.Rmd", template = "apa6_word", package = "papaja")
+
