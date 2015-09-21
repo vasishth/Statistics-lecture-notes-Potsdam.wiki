@@ -48,3 +48,9 @@ In the data, if a continuous predictor is included, it has to be a vector. Use a
     rmarkdown::draft("mymanuscript.Rmd", template = "apa6_pdf", package = "papaja")
     rmarkdown::draft("mymanuscript.Rmd", template = "apa6_word", package = "papaja")
 
+# How to install JAGS on ubuntu machines
+
+Execute the following commands (get the latest rjags version)
+
+   wget http://cran.r-project.org/src/contrib/Archive/rjags/rjags_3-4.tar.gz
+   sudo R CMD INSTALL --configure-args='--with-jags-include=/usr/local/include/JAGS --with-jags-lib=/usr/local/lib{64} --enable-rpath' rjags_3-4.tar.gz
