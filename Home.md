@@ -6,6 +6,16 @@ Welcome to the Statistics-lecture-notes-Potsdam wiki! These are notes I keep for
 
 # Obscure R commands 
 
+- You want to change a subject's id to just a number, where the id has a number and letter or more than one letter
+
+Example:
+
+     library(gsubfn)
+     #test:
+     strapply("201tt", "[0-9]+")
+     subj<-strapply(as.character(datcrit$subject),"[0-9]+")
+     datcrit$subj<-as.numeric(unlist(subj))
+
 - You want to search a column of a data frame using regular expression search, and recode that column.
 
 Example: 
